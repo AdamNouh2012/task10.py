@@ -35,3 +35,8 @@ for clue in treasure["clues"]:
     for item in treasure["locations"][clue]["items"]:
         if item == "gold coin":
             print(f"Treasure found in {clue}")
+for clue in treasure["clues"]:
+    print(clue, end=" : ")
+    for item in treasure["locations"][clue]["items"]:
+        print(item, end=" , ")
+    print()
