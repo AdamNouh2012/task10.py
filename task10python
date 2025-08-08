@@ -1,0 +1,37 @@
+treasure={
+    "clues" : ["beach","cave","waterfall"],
+   "locations": {
+    
+   
+   "beach" : {
+       "items":["compass","Shovel"],
+        "hint" :  "dig here!"
+   },
+   "cave":{
+       "items":["lanterns","gold coin"],
+       "hint": "look behind the rocks"
+   },
+   "waterfall" :{
+       "items":["swimming suit","oxygen tank" ],
+       "hint" : "it is under the water"}
+},
+
+   "crews" : ["first mate", "navigator"]
+   
+}
+treasure["crews"].append("cook")
+volcano ={"volcano": {
+    "items":["diamonds", "lava boots"],
+    "hint" : "wear protection"
+}}
+
+treasure["locations"].update(volcano)
+
+treasure["clues"].append("volcano")
+
+treasure["crews"].pop(1)
+
+for clue in treasure["clues"]:
+    for item in treasure["locations"][clue]["items"]:
+        if item == "gold coin":
+            print(f"Treasure found in {clue}")
